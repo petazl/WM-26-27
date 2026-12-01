@@ -23,6 +23,7 @@ folderNames = {
     'Efficiency'
     'short-circuit'
     'torque-speed-envelope'
+    'Open-circuit-valid'
     };
 
 outputFile = fullfile(scriptFolder, 'MDD.xlsx');
@@ -310,6 +311,11 @@ function filterParameters = getFilterParameters(fileType)
         case 'torque-speed-envelope'
             filterParameters.buffer = 100;
             filterParameters.channel = 'FMI 1';
+
+        case 'Open-circuit-valid'
+
+            filterParameters.buffer = 100;
+            filterParameters.channel = 'EV_Phase1_Mean_Voltage';
 
         otherwise
             error('Unknown file type: %s', string(fileType));

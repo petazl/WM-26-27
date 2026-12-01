@@ -1,15 +1,15 @@
 files = dir("*.tdms");
-loadfile = tdmsread(files(1).name);
+loadfile = tdmsread(files(2).name);
 data = loadfile{1};
 
 data = addvars(data, (1:height(data))', ...
     'Before', 1, 'NewVariableNames', 'SampleID');
 
-% plot(data.SampleID, data.("FMI 1"), '-',Color='b');
+% plot(data.SampleID, data.("EV_Measured_Speed"), '-',Color='b');
 % hold on
 % plot(data.SampleID, data.SpeedMeasured,'-',Color='r');
 
-channelName = 'bob';
+channelName = 'EV_Phase1_Mean_Voltage';
 
 threshold = 1.0;
 
@@ -33,7 +33,7 @@ starts = find(transitions == 1);
 ends = find(transitions == -1) - 1;
 
 % Select even-numbered regions
-buffer = 50;
+buffer = 100;
 
 selectedStarts = max(1, starts(2:2:end) - buffer);
 selectedEnds = min(height(data), ends(2:2:end) + buffer);
@@ -51,7 +51,7 @@ end
 
 
 % figure;
-% 
+
 % for i = 1:(width(data) - 10)
 %     subplot(10,10,i)
 %     plot(data.SampleID(1:10:end), data{1:10:end,i+1}, '-')
@@ -73,3 +73,6 @@ for k = 1:length(selectedStarts)
     filteredData = [filteredData; region];
 
 end
+
+
+plot(filteredData.SampleID,filteredData.EV_Phase1_Mean_Voltage)

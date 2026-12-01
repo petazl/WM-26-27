@@ -1,0 +1,90 @@
+id_hex,id_dec,message,direction_from_VCU,period_ms,original_dbc_file,signal,start_bit,length,byte_order,signed,factor,offset,units,found_in_blocks
+0x0,0,NMT,TX,20,SevconNode1_SingleRotor.dbc,NMT_node,8,8,Intel (LE),N,1,0,,Motostudent/raptor_can_txmsg3
+0x0,0,NMT,TX,20,SevconNode1_SingleRotor.dbc,NMT_command,0,8,Intel (LE),N,1,0,,Motostudent/raptor_can_txmsg3
+0xa5,165,M165_Motor_Position_Info,RX,0,20240129 Gen5 CAN DB.dbc,INV_Delta_Resolver_Filtered,48,16,Intel (LE),Y,0.1,0,angle:deg,Inverter_Inputs/raptor_can_rxmsg2
+0xa5,165,M165_Motor_Position_Info,RX,0,20240129 Gen5 CAN DB.dbc,INV_Electrical_Output_Frequency,32,16,Intel (LE),Y,0.1,0,frequency:Hz,Inverter_Inputs/raptor_can_rxmsg2
+0xa5,165,M165_Motor_Position_Info,RX,0,20240129 Gen5 CAN DB.dbc,INV_Motor_Speed,16,16,Intel (LE),Y,1,0,angular_speed:rpm,Inverter_Inputs/raptor_can_rxmsg2
+0xa5,165,M165_Motor_Position_Info,RX,0,20240129 Gen5 CAN DB.dbc,INV_Motor_Angle_Electrical,0,16,Intel (LE),N,0.1,0,angle:deg,Inverter_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Direction_Command,56,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Inverter_Enable_State,48,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Relay_3_Status,26,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Relay_4_Status,27,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Relay_2_Status,25,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Inverter_Run_Mode,32,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Inverter_Command_Mode,40,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Relay_1_Status,24,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Inverter_State,16,8,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_VSM_State,0,8,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Inverter_Enable_Lockout,55,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Inverter_Discharge_State,37,3,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Relay_5_Status,28,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Relay_6_Status,29,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_BMS_Active,57,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_BMS_Torque_Limiting,58,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_PWM_Frequency,8,8,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Limit_Max_Speed,59,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Limit_Hot_Spot,60,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Low_Speed_Limiting,61,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Rolling_Counter,44,4,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Limit_Coolant_Derating,62,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Self_Sensing_Assist_Enable,33,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Limit_Stall_Burst_Model,63,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Burst_Model_Mode,49,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xaa,170,M170_Internal_States,RX,0,20240129 Gen5 CAN DB.dbc,INV_Key_Switch_Start_Status,54,1,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg2
+0xab,171,M171_Fault_Codes,RX,0,20240129 Gen5 CAN DB.dbc,INV_Post_Fault_Hi,16,16,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg; Inverter_Inputs/raptor_can_rxmsg
+0xab,171,M171_Fault_Codes,RX,0,20240129 Gen5 CAN DB.dbc,INV_Post_Fault_Lo,0,16,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg; Inverter_Inputs/raptor_can_rxmsg
+0xab,171,M171_Fault_Codes,RX,0,20240129 Gen5 CAN DB.dbc,INV_Run_Fault_Hi,48,16,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg; Inverter_Inputs/raptor_can_rxmsg
+0xab,171,M171_Fault_Codes,RX,0,20240129 Gen5 CAN DB.dbc,INV_Run_Fault_Lo,32,16,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg; Inverter_Inputs/raptor_can_rxmsg
+0xb1,177,M177_Torque_Capability,RX,0,20240129 Gen5 CAN DB.dbc,INV_Torque_Capability,0,16,Intel (LE),N,0.1,0,torque:N.m,Inverter_Inputs/raptor_can_rxmsg3
+0x101,257,Command,TX,20,SevconNode1_SingleRotor.dbc,Torque_demand,16,16,Intel (LE),Y,0.5,0,Nm,Motostudent/raptor_can_txmsg2
+0x101,257,Command,TX,20,SevconNode1_SingleRotor.dbc,Speed_demand,32,32,Intel (LE),Y,1,0,rpm,Motostudent/raptor_can_txmsg2
+0x101,257,Command,TX,20,SevconNode1_SingleRotor.dbc,Control_word,0,16,Intel (LE),N,1,0,,Motostudent/raptor_can_txmsg2
+0x12d,301,M1,RX,0,SevconNode1_SingleRotor.dbc,Phase_current,48,16,Intel (LE),Y,1,0,Arms,Inverter_Inputs/raptor_can_rxmsg1
+0x12d,301,M1,RX,0,SevconNode1_SingleRotor.dbc,Speed,0,32,Intel (LE),Y,1,0,rpm,Inverter_Inputs/raptor_can_rxmsg1
+0x12d,301,M1,RX,0,SevconNode1_SingleRotor.dbc,Reported_torque,32,16,Intel (LE),Y,0.0625,0,Nm,Inverter_Inputs/raptor_can_rxmsg1
+0x251,593,BMS_CellStatus_Temperatures,RX,0,RacingBMS_w_newIVT.dbc,BMS_CellStatus_MinCellTemp,16,8,Intel (LE),Y,1,0,degC,BMS_Inputs/raptor_can_rxmsg4; BMS_Inputs/raptor_can_rxmsg5
+0x251,593,BMS_CellStatus_Temperatures,RX,0,RacingBMS_w_newIVT.dbc,BMS_CellStatus_MaxCellTemp,8,8,Intel (LE),Y,1,0,degC,BMS_Inputs/raptor_can_rxmsg4; BMS_Inputs/raptor_can_rxmsg5
+0x251,593,BMS_CellStatus_Temperatures,RX,0,RacingBMS_w_newIVT.dbc,BMS_CellStatus_AvgCellTemp,0,8,Intel (LE),Y,1,0,degC,BMS_Inputs/raptor_can_rxmsg4; BMS_Inputs/raptor_can_rxmsg5
+0x252,594,BMS_CellStatusVoltages,RX,0,RacingBMS_w_newIVT.dbc,BMS_CellStatus_MinCellVoltage,32,16,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg1
+0x252,594,BMS_CellStatusVoltages,RX,0,RacingBMS_w_newIVT.dbc,BMS_CellStatus_MaxCellVoltage,16,16,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg1
+0x252,594,BMS_CellStatusVoltages,RX,0,RacingBMS_w_newIVT.dbc,BMS_CellStatus_AvgCellVoltage,0,16,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg1
+0x253,595,BMS_AvailCurrent,RX,0,RacingBMS_w_newIVT.dbc,BMS_AvailCurrent_MaxDischarge,16,16,Intel (LE),N,0.1,0,A,BMS_Inputs/raptor_can_rxmsg3
+0x253,595,BMS_AvailCurrent,RX,0,RacingBMS_w_newIVT.dbc,BMS_AvailCurrent_MaxCharge,0,16,Intel (LE),N,0.1,0,A,BMS_Inputs/raptor_can_rxmsg3
+0x260,608,BMS_Contactor_Flags,RX,0,RacingBMS_w_newIVT.dbc,Load_Contactor_Active,0,8,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg6
+0x260,608,BMS_Contactor_Flags,RX,0,RacingBMS_w_newIVT.dbc,Precharge_Active,8,8,Intel (LE),N,1,0,,BMS_Inputs/raptor_can_rxmsg6
+0x521,1313,IVT_Msg_Result_I,RX,0,IVT-S_12082020.dbc,IVT_Result_I_System_Error,15,1,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg
+0x521,1313,IVT_Msg_Result_I,RX,0,IVT-S_12082020.dbc,IVT_Result_I_OCS,12,1,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg
+0x521,1313,IVT_Msg_Result_I,RX,0,IVT-S_12082020.dbc,IVT_Result_I_Measurement_Error,14,1,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg
+0x521,1313,IVT_Msg_Result_I,RX,0,IVT-S_12082020.dbc,IVT_Result_I_Channel_Error,13,1,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg
+0x521,1313,IVT_Msg_Result_I,RX,0,IVT-S_12082020.dbc,IVT_ID_Result_I,0,8,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg
+0x521,1313,IVT_Msg_Result_I,RX,0,IVT-S_12082020.dbc,IVT_MsgCount_Result_I,8,4,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg
+0x521,1313,IVT_Msg_Result_I,RX,0,IVT-S_12082020.dbc,IVT_Result_I,40,32,Motorola (BE),Y,1,0,mA,Motostudent/raptor_can_rxmsg
+0x522,1314,IVT_Msg_Result_U1,RX,0,RacingBMS_w_newIVT.dbc,IVT_Result_U1_System_Error,15,1,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg5
+0x522,1314,IVT_Msg_Result_U1,RX,0,RacingBMS_w_newIVT.dbc,IVT_Result_U1_Measurement_Error,14,1,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg5
+0x522,1314,IVT_Msg_Result_U1,RX,0,RacingBMS_w_newIVT.dbc,IVT_Result_U1_Channel_Error,13,1,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg5
+0x522,1314,IVT_Msg_Result_U1,RX,0,RacingBMS_w_newIVT.dbc,IVT_Result_U1_OCS,12,1,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg5
+0x522,1314,IVT_Msg_Result_U1,RX,0,RacingBMS_w_newIVT.dbc,IVT_ID_Result_U1,0,8,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg5
+0x522,1314,IVT_Msg_Result_U1,RX,0,RacingBMS_w_newIVT.dbc,IVT_Result_U1,40,32,Motorola (BE),Y,1,0,mV,Motostudent/raptor_can_rxmsg5
+0x522,1314,IVT_Msg_Result_U1,RX,0,RacingBMS_w_newIVT.dbc,IVT_MsgCount_Result_U1,8,4,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg5
+0x523,1315,IVT_Msg_Result_U2,RX,0,RacingBMS_w_newIVT.dbc,IVT_Result_U2_System_Error,15,1,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg6
+0x523,1315,IVT_Msg_Result_U2,RX,0,RacingBMS_w_newIVT.dbc,IVT_Result_U2_OCS,12,1,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg6
+0x523,1315,IVT_Msg_Result_U2,RX,0,RacingBMS_w_newIVT.dbc,IVT_Result_U2_Measurement_Error,14,1,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg6
+0x523,1315,IVT_Msg_Result_U2,RX,0,RacingBMS_w_newIVT.dbc,IVT_Result_U2_Channel_Error,13,1,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg6
+0x523,1315,IVT_Msg_Result_U2,RX,0,RacingBMS_w_newIVT.dbc,IVT_ID_Result_U2,0,8,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg6
+0x523,1315,IVT_Msg_Result_U2,RX,0,RacingBMS_w_newIVT.dbc,IVT_MsgCount_Result_U2,8,4,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg6
+0x523,1315,IVT_Msg_Result_U2,RX,0,RacingBMS_w_newIVT.dbc,IVT_Result_U2,40,32,Motorola (BE),Y,1,0,mV,Motostudent/raptor_can_rxmsg6
+0x524,1316,IVT_Msg_Result_U3,RX,0,RacingBMS_w_newIVT.dbc,IVT_Result_U3_System_Error,15,1,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg7
+0x524,1316,IVT_Msg_Result_U3,RX,0,RacingBMS_w_newIVT.dbc,IVT_Result_U3_OCS,12,1,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg7
+0x524,1316,IVT_Msg_Result_U3,RX,0,RacingBMS_w_newIVT.dbc,IVT_Result_U3_Measurement_Error,14,1,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg7
+0x524,1316,IVT_Msg_Result_U3,RX,0,RacingBMS_w_newIVT.dbc,IVT_Result_U3_Channel_Error,13,1,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg7
+0x524,1316,IVT_Msg_Result_U3,RX,0,RacingBMS_w_newIVT.dbc,IVT_ID_Result_U3,0,8,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg7
+0x524,1316,IVT_Msg_Result_U3,RX,0,RacingBMS_w_newIVT.dbc,IVT_Result_U3,40,32,Motorola (BE),Y,1,0,mV,Motostudent/raptor_can_rxmsg7
+0x524,1316,IVT_Msg_Result_U3,RX,0,RacingBMS_w_newIVT.dbc,IVT_MsgCount_Result_U3,8,4,Motorola (BE),N,1,0,,Motostudent/raptor_can_rxmsg7
+0x708,1800,VCU_Brake_Throttle,TX,100,datalogger_fixedIDS.dbc,Throttle_Position,0,16,Intel (LE),N,1,0,%,Motostudent/raptor_can_txmsg
+0x708,1800,VCU_Brake_Throttle,TX,100,datalogger_fixedIDS.dbc,Brake_On,16,1,Intel (LE),N,1,0,,Motostudent/raptor_can_txmsg
+0x709,1801,SpdLimTorque,TX,100,datalogger_fixedIDS.dbc,SpdLimActive,0,1,Intel (LE),N,1,0,,Motostudent/raptor_can_txmsg4
+0x709,1801,SpdLimTorque,TX,100,datalogger_fixedIDS.dbc,ZeroTorqueActive,8,1,Intel (LE),N,1,0,,Motostudent/raptor_can_txmsg4
+0x70a,1802,RelayFaultStatus,TX,100,datalogger_fixedIDS.dbc,IMD_FaultStatus,0,8,Intel (LE),N,1,0,,Motostudent/raptor_can_txmsg1
+0x70a,1802,RelayFaultStatus,TX,100,datalogger_fixedIDS.dbc,BMS_FaultStatus,8,8,Intel (LE),N,1,0,,Motostudent/raptor_can_txmsg1
+0x70a,1802,RelayFaultStatus,TX,100,datalogger_fixedIDS.dbc,Interlock_FaultStatus,16,8,Intel (LE),N,1,0,bool,Motostudent/raptor_can_txmsg1
+0x70a,1802,RelayFaultStatus,TX,100,datalogger_fixedIDS.dbc,Charger_FaultStatus,24,8,Intel (LE),N,1,0,bool,Motostudent/raptor_can_txmsg1

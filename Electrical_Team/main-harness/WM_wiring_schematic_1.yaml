@@ -1,0 +1,147 @@
+pymetadata:
+  title: Warwick Moto - Connector definitions
+  description: >-
+    Connector name = plug that mates with the device; device name is in notes.
+    Connectors only - no cables/connections defined yet.
+  revision: '0.3'
+
+connectors:
+
+  # ---------------------------------------------------------------- VCU
+  # Source: GCM48-2104 datasheet, section 8 "Connector and Pinout"
+  64320-1311:
+    type: Molex MX123 48-way plug (black keying)
+    manufacturer: Molex
+    mpn: '643201311'
+    pincount: 48
+    pins: [A1, A2, A3, A4, B1, B2, B3, B4, C1, C2, C3, C4, D1, D2, D3, D4, E1, E2, E3, E4, F1, F2, F3, F4,
+           G1, G2, G3, G4, H1, H2, H3, H4, J1, J2, J3, J4, K1, K2, K3, K4, L1, L2, L3, L4, M1, M2, M3, M4]
+    pinlabels: [LSO2, LSO8, LSO1, LSO7, LSO3, AN3, AN7, DG4, LSO4, AN4, AN8, DG3, LSO5, AN5, AN9, DG2,
+                'LSO6 (FLIM)', AN6, AN10, DG1, SENSOR POWER, SENSOR GROUND, AN12, AN11,
+                WAKE INPUT1, AN2, AN1, LIN3, CAN1+, CAN1-, CAN6-, CAN6+, CAN2+, CAN2-, CAN4-, CAN5-,
+                CAN3+, CAN3-, CAN4+, CAN5+, BATT, BATT, GND, GND, H1+, H1-, LIN1, LIN2]
+    notes: 'Device: New Eagle GCM48-2104 VCU. Connector kit: CON-KIT-GCM48-2104'
+
+  # ---------------------------------------------------------------- INVERTER
+  # Source: HyPer-Drive User Manual Rev.A.1, Controller I/O table (p.47-49)
+  # and Standard K1 harness pinout (p.8)
+  776164-1:
+    type: TE AMPSEAL 35-way plug (K1)
+    manufacturer: TE Connectivity
+    mpn: 776164-1
+    pincount: 35
+    pins: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20,
+           21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]
+    pinlabels:
+      - I/O GND
+      - CAN-L
+      - CAN-L RES (120R term.)
+      - DIG IN 1 (Interlock)
+      - DIG IN 2 (Forward)
+      - DIG IN 3 (Reverse)
+      - DIG IN 4 (Clutch / 0% regen)
+      - DIG IN 5
+      - I/O GND (Encoder GND)
+      - +12V OUT
+      - AN IN 1 (Throttle wiper 1)
+      - I/O GND (Analog / Thermistor GND)
+      - CAN-H
+      - CAN-H RES
+      - LIN (Display)
+      - DIG IN 6
+      - AN IN 2 (Throttle wiper 2)
+      - DIG IN 7 (Profile 2)
+      - DIG IN 8 (Profile 3)
+      - DIG IN 9
+      - ENCODER 1 SIN
+      - AN IN 3
+      - AN IN 4 (Brake pot wiper)
+      - KEY SWITCH IN (8-28V)
+      - COIL RETURN
+      - DRIVER OUT 1
+      - DRIVER OUT 2
+      - DRIVER OUT 3
+      - DRIVER OUT 4
+      - DIG OUT 1 (Decel lights)
+      - DIG OUT 2
+      - MOTOR THERMISTOR
+      - ENCODER 1 COS
+      - AN IN 5
+      - +5V OUT (Encoder)
+    notes: >-
+      Device: NetGain HyPer-Drive X1 ISO inverter, port K1. Contacts 770854-1, strain relief 776463-1.
+      CHECK: manual p.39 swaps the RES pins (K1-3 = CAN-H RES, K1-14 = CAN-L RES) vs the I/O table used here.
+
+  # ---------------------------------------------------------------- DATALOGGER
+  # Source: AiM MXm datasheet v1.06 (p.3) and MXm user guide (p.63-66)
+  MXm 37-way Deutsch plug:
+    type: Deutsch Autosport 37-way female plug (AiM harness V02573310)
+    manufacturer: Deutsch
+    mpn: TBD
+    pincount: 37
+    pinlabels:
+      - 9-15V POWER IN
+      - BATTERY GND
+      - CAN+ EXP
+      - GND
+      - +VBATT CAN
+      - CAN- EXP
+      - +VBEXT
+      - CAN1+ / ECU RS232 TX
+      - CAN1- / ECU RS232 RX
+      - GND
+      - ECU K-LINE
+      - USB D+
+      - USB D-
+      - GND
+      - RPM
+      - GND
+      - +VBATT
+      - SPEED2
+      - SPEED1
+      - GND
+      - +VBATT
+      - ANALOG IN 1
+      - ANALOG GND
+      - +VBATT
+      - +VREF
+      - ANALOG IN 2
+      - ANALOG GND
+      - +VBATT
+      - +VREF
+      - ANALOG IN 3
+      - ANALOG GND
+      - +VBATT
+      - +VREF
+      - ANALOG IN 4
+      - ANALOG GND
+      - +VBATT
+      - +VREF
+    notes: 'Device: AiM MXm dash logger, main connector. Exact Deutsch part number not given in AiM docs - TBD'
+
+  DTP06-4S:
+    type: Deutsch DTP 4-way plug (socket contacts)
+    manufacturer: Deutsch (TE)
+    mpn: DTP06-4S
+    pincount: 4
+    pinlabels: [HIGH SIDE OUT 2, 9-15V POWER IN, 9-15V POWER IN, HIGH SIDE OUT 1]
+    notes: 'Device: AiM MXm dash logger, power connector (kit X87KCDTP064S)'
+
+# ---------------------------------------------------------------- JUNCTION BOX
+  AS618-32SC:
+    type: Autosport AS 18-32 connector
+    manufacturer: Deutsch
+    mpn: AS618-32SC
+    pincount: 32
+    #pins: 
+    #pinlabels:
+ 
+
+# Display each connector on its own, without any wiring.
+connections:
+  - [64320-1311]
+  - [776164-1]
+  - [MXm 37-way Deutsch plug]
+  - [DTP06-4S]
+  - [AS618-32SC]
+ 

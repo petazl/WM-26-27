@@ -1,0 +1,45 @@
+# Power conversion and insulation monitoring connectors.
+# Library file: defines connectors only. Harness files in ../harnesses use them.
+
+connectors:
+
+  # ---- Power conversion -------------------------------------------------
+  DCDC:
+    type: Würth 74651173R terminals (MP1-MP4)
+    subtype: DC-DC board, LV out + HV in
+    pincount: 4
+    pinlabels: [LV+ (MP1), LV- (MP2), HV HV+ (MP3), HV HV- (MP4)]
+    pincolors: ["", "", HV, HV]     # HV = orange swatch, custom code from render.py
+    mpn: 74651173R
+    notes: >-
+      Board is allways on when HV is engaged
+      whenever HV is present: no enable, no fault output (IOG not connected). maybe send IOG to somewhere so we know DCDC is working.
+      HV Pins 3-4 are HV. HV+ goes through on-board fuse F1 (EKM10-20-1P), D1 and choke FL1 to PS1 +VIN.
+      Use HV-rated orange cable on pins 3-4, route away from LV wiring.
+
+  DCDC_FAN:
+    type: DC-DC board fan header (P1)
+    subtype: on DC-DC board
+    pincount: 2
+    pinlabels: [FAN+, FAN-]
+    mpn: 662102145024
+    notes: >-
+      FAN+ = LV+, FAN- = LV- on the board. Fan runs whenever HV is present.
+
+  # ---- Insulation monitoring -------------------------------------------
+  # One box for all 3 physical connectors on the iso175:
+  #   LV.1-LV.8 = 8-pin LV connector, HV+.1/.2 and HV-.1/.2 = the two 2-pin HV connectors
+  IMD:
+    type: Bender ISOMETER iso175 (LV + HV connectors)
+    manufacturer: Bender
+    mpn: iso175
+    pins: [LV.1, LV.2, LV.3, LV.4, LV.5, LV.6, LV.7, LV.8,
+           HV+.1, HV+.2, HV-.1, HV-.2]
+    pinlabels: [Kl.31 (GND), Kl.15 (+12V), E (CHASSIS), NC, CAN_H, CAN_L, NC, OK_HS,
+                HV HV+ / L1, HV HV+ / L1, HV HV- / L2, HV HV- / L2]
+    pincolors: ["", "", "", "", "", "", "", "",
+                HV, HV, HV, HV]     # HV = orange swatch, custom code from render.py
+    notes: >-
+      Pinout from Bender wiring diagram. Pin 2 needs a series fuse
+      Pin 3E = own wire to chassis, not shared with signal GND.
+      Check datasheet whether both must be wired.

@@ -1,0 +1,7 @@
+# CMU cell voltage taps: CMU_V_LO (C0-C7) and CMU_V_HI (C8-C15) to the cell busbars.
+# Connectors come from ../library. Render with:  python render.py harnesses\cmu_cell_taps.yml
+
+# Placeholders: replace with real wiring (connector -> cable -> cell busbars).
+connections:
+  - - CMU_V_LO: [1]
+  - - CMU_V_HI: [1]

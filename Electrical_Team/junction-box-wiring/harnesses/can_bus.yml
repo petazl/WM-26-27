@@ -1,0 +1,7 @@
+# CAN bus headers on the master: H7 (CAN1) and H8 (CAN2).
+# Connectors come from ../library. Render with:  python render.py harnesses\can_bus.yml
+
+# Placeholders: replace with real wiring (master header -> twisted pair -> other CAN nodes).
+connections:
+  - - MASTER_H7: [1]
+  - - MASTER_H8: [1]

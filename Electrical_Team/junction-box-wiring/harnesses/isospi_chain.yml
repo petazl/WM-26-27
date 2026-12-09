@@ -1,0 +1,18 @@
+# isoSPI chain: master H1 -> CMU1 SPI_A. CMU1 SPI_B goes on to the next CMU.
+# Connectors come from ../library. Render with:  python render.py harnesses\isospi_chain.yml
+
+cables:
+  W_ISOSPI1:
+    type: Twisted pair
+    wirecount: 2
+    wirelabels: [IP, IM]
+    notes: >-
+      Pair is crossed: master H1 is IP, IM on pins 1, 2 but CMU SPI_A is
+      IM_A, IP_A. Keeps IP to IP and IM to IM.
+
+connections:
+  - - MASTER_H1: [1, 2]
+    - W_ISOSPI1: [1, 2]
+    - CMU_SPI_A: [2, 1]
+  # Placeholder: CMU1 port B, to the next CMU's SPI_A.
+  - - CMU_SPI_B: [1]

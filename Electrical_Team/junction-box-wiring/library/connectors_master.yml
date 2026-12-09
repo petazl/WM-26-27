@@ -1,0 +1,81 @@
+# Master board connectors (BMS master, STM32H723).
+# Source: WM&WR_MCU_sch_2026-11-04.pdf. Pin labels are the net names exactly as
+# in the schematic. Master GND is LV ground (12V system), NOT the CMU's GND.
+# Library file: defines connectors only. Harness files in ../harnesses use them.
+
+connectors:
+
+  MASTER_U9:
+    type: BMS MCU
+    subtype: Micro-Fit 3.0, 2x12
+    manufacturer: Molex
+    mpn: 43045-2427
+    pincount: 24
+    pinlabels: [GND, GND, 12V, Dis Charge enable, Charge enable,
+                -ve contactor, +ve contactor, Pre charg contactor,
+                BMS_Error, DCDC, FAN1, GPIO3,
+                GND, NC, NC, NC, contactor_spares2, contactor_spares1,
+                NC, NC, CANL2, CANH2, CANL1, CANH1]
+    notes: >-
+      Mates with Molex 43025-2400 housing + 43030 crimp terminals.
+      
+      Several net names here don't match the board circuit, check with leader.
+      
+      Pins 14-16 and 19-20 not connected. Pin 10 DCDC, don't know if this is 12V from the DCDC or what...
+
+  MASTER_H1:
+    type: isoSPI to CMUs (H1)
+    subtype: 2-pin header
+    pincount: 2
+    pinlabels: [IP, IM]
+    notes: >-
+      From LTC6820 (U2) via ESMIT-4180 transformer. Pin order is IP, IM:
+      opposite to the CMU's SPI_A. Pin 2 shows grey (unconnected) dots in the
+      schematic: check IM really reaches pin 2.
+
+  # ---- CAN ------------------------------------------------------------------
+  MASTER_H7:
+    type: CAN1 header (H7)
+    subtype: 2-pin header
+    pincount: 2
+    pinlabels: [CAN1H, CAN1L]
+    notes: >-
+      Same bus as U9 pins 23-24. Jumper J5 enables on-board 120R split termination
+      (2x 60R + 4.7nF to GND).
+
+  MASTER_H8:
+    type: CAN2 header (H8)
+    subtype: 2-pin header
+    pincount: 2
+    pinlabels: [CAN2H, CAN2L]
+    notes: >-
+      Same bus as U9 pins 21-22. Jumper J6 enables on-board 120R split termination
+      (2x 60R + 4.7nF to GND).
+
+  # ---- Programming / debug (not part of the vehicle harness) -------------
+  MASTER_H14:
+    type: SWD header (H14)
+    subtype: 1x6, ST-Link pin order
+    pincount: 6
+    pinlabels: [+3V3, SYS_JTCK-SWCLK, GND, SYS_JTMS-SWDIO, NRST, SYS_JTDO-SWO]
+
+  MASTER_U58:
+    type: UART header (U58)
+    subtype: 1x4
+    manufacturer: Würth
+    mpn: '61300411821'
+    pincount: 4
+    pinlabels: [GND, USART10_RX, USART10_TX, +5V]
+    notes: >-
+      RX/TX are named from the MCU side: adapter TX goes to pin 2, adapter RX to pin 3.
+      Pin 4 is +5V: don't connect it to an adapter's own 5V output.
+
+  MASTER_USB3:
+    type: USB connector, DFU (USB3)
+    manufacturer: Molex
+    mpn: 105164-0001
+    pincount: 6
+    pinlabels: [VCC (+5V), D-, D+, ID, GND, SHELL (GND)]
+    notes: >-
+      Sheet says USB-C, but the 5-pin VCC/D-/D+/ID/GND pinout is micro-USB.
+      Check which connector is actually fitted. ID pin not connected.

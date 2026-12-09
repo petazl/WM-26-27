@@ -1,0 +1,6 @@
+# Master board main harness (MASTER_U9): 12V, CAN, contactors, enables, fan, DC-DC.
+# Connectors come from ../library. Render with:  python render.py harnesses\master_main.yml
+
+# Placeholder: replace with real wiring (MASTER_U9 -> cable -> contactors, CAN, ...).
+connections:
+  - - MASTER_U9: [1]

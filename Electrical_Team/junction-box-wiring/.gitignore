@@ -1,0 +1,15 @@
+# Python / IDE
+.venv/
+__pycache__/
+.idea/
+
+# WireViz outputs: regenerate with render.py (avoids merge conflicts on images)
+renders/
+*.png
+*.svg
+*.html
+*.bom.tsv
+*.gv
+
+# Scratch
+Test.py

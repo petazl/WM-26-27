@@ -1,0 +1,8 @@
+# CMU thermistors: CMU_TEMP_Left (NTC1-7) and CMU_TEMP_Right (NTC8-14).
+# Each CMU's NTC GND is its own stack negative: never share it with LV GND or another CMU.
+# Connectors come from ../library. Render with:  python render.py harnesses\cmu_ntc.yml
+
+# Placeholders: replace with real wiring (connector -> cable -> thermistors).
+connections:
+  - - CMU_TEMP_Left: [1]
+  - - CMU_TEMP_Right: [1]

@@ -1,0 +1,73 @@
+# CMU connectors (self-made CMU, 15 cells).
+# Source: WM&WR_CMU_sch_2026-11-04.pdf.
+# (VC15 - DZT5551 - VREG), so CMU GND = stack negative (C0), NOT LV ground.
+# Only the isoSPI ports are galvanically isolated.
+# Library file: defines connectors only. Harness files in ../harnesses use them.
+
+connectors:
+
+  CMU_TEMP_Left:
+    type: Temp connector Left (U11)
+    subtype: Micro-Fit 3.0, 1x8
+    manufacturer: Molex
+    mpn: 43650-0829
+    pincount: 8
+    pinlabels: [NTC7, NTC6, NTC5, NTC4, NTC3, NTC2, NTC1, GND]
+    notes: >-
+      NTCs go to ADBMS1818 GPIO.
+      GND here is stack negative.
+
+  CMU_TEMP_Right:
+    type: Temp connector Right (U9)
+    subtype: Micro-Fit 3.0, 1x8
+    manufacturer: Molex
+    mpn: 43650-0829
+    pincount: 8
+    pinlabels: [GND, NTC14, NTC13, NTC12, NTC11, NTC10, NTC9, NTC8]
+    notes: >-
+      GND is on pin 1 here but pin 8 on the Left connector so its mirrored.
+      GND here is stack negative.
+
+  CMU_V_LO:
+    type: Volts connector, cells low (U12)
+    subtype: Micro-Fit 3.0, 1x8
+    manufacturer: Molex
+    mpn: 43650-0829
+    pincount: 8
+    pinlabels: [HV C0, HV C1, HV C2, HV C3, HV C4, HV C5, HV C6, HV C7]
+    pincolors: [HV, HV, HV, HV, HV, HV, HV, HV]
+    notes: >-
+      Cell voltage taps.
+      U12 has nets C0-C7, so it's CMU_V_LO.
+
+  CMU_V_HI:
+    type: Volts connector, cells high (U14)
+    subtype: Micro-Fit 3.0, 1x8
+    manufacturer: Molex
+    mpn: 43650-0829
+    pincount: 8
+    pinlabels: [HV C8, HV C9, HV C10, HV C11, HV C12, HV C13, HV C14, HV C15]
+    pincolors: [HV, HV, HV, HV, HV, HV, HV, HV]
+    notes: >-
+      Cell voltage taps. C15 = stack top, also powers the CMU via DZT5551.
+      U14 has nets C8-C15, so it's CMU_V_HI.
+
+  CMU_SPI_A:
+    type: isoSPI port A (entry)
+    subtype: Micro-Fit 3.0, 1x2
+    manufacturer: Molex
+    mpn: 43650-0227
+    pincount: 2
+    pinlabels: [IM_A, IP_A]
+    notes: >-
+      Isolated SPI. Twisted pair.
+
+  CMU_SPI_B:
+    type: isoSPI port B (exit)
+    subtype: Micro-Fit 3.0, 1x2
+    manufacturer: Molex
+    mpn: 43650-0227
+    pincount: 2
+    pinlabels: [IM_B, IP_B]
+    notes: >-
+      Isolated SPI. Twisted pair, daisy-chain to next CMU's SPI_A.

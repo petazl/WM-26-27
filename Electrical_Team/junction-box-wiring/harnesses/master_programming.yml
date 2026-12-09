@@ -1,0 +1,8 @@
+# Master board programming / debug ports: SWD (H14), UART (U58), USB DFU (USB3).
+# Bench use only, not part of the vehicle harness.
+# Connectors come from ../library. Render with:  python render.py harnesses\master_programming.yml
+
+connections:
+  - - MASTER_H14: [1]
+  - - MASTER_U58: [1]
+  - - MASTER_USB3: [1]

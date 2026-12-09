@@ -1,0 +1,10 @@
+# Junction box: DC-DC, DC-DC fan and IMD.
+# Connectors come from ../library. Render with:  python render.py harnesses\junction_box.yml
+
+# Placeholder sets: WireViz hides connectors that aren't in any connection.
+# Each line below just makes one connector show up. Replace them with real
+# wiring (connector -> cable -> connector) as you go.
+connections:
+  - - DCDC: [1]
+  - - DCDC_FAN: [1]
+  - - IMD: [LV.1]   # LV.4, LV.7 are NC
